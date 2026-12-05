@@ -1,0 +1,6 @@
+{
+  "name": "LankaTrailMate",
+  "description": "Beyond the Tourist Trail. All-island Sri Lanka tourism platform for day tours, round tours, experiences, private transfers, and tailor-made trip planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
